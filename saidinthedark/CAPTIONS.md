@@ -1,0 +1,124 @@
+# Said in the Dark: captions and pinned comments
+
+Pinned comments for TikTok and YouTube must be pasted by hand (Buffer only sets a first comment on Instagram).
+
+## 1. Photo address
+
+Caption: She never gave him her address. Her photos did. Based on real cases.
+
+Pinned comment: iPhone: Settings > Privacy & Security > Location Services > Camera > Never. To send one photo without its location, tap Share, then Options at the top, and turn Location off. Android: in the Camera app's settings, turn off location tags (names vary by phone). Source: Apple Support, "Manage location metadata in Photos".
+
+## 2. PIN
+
+Caption: Three tries should have kept him out. Her ID said otherwise. Based on real cases.
+
+Pinned comment: University of Cambridge, "A Birthday Present Every Eleven Wallets?" (Bonneau, Preibusch and Anderson, 2012): with 3 guesses and nothing else, a thief gets in about 1.4% of the time. Knowing the owner's birth date raises that to about 5.5%. Many banks let you change a card PIN in their app, at their own cash machines or by phone. iPhone passcode: Settings > Face ID & Passcode > Change Passcode.
+
+## 3. Lock screen
+
+Caption: Her phone was locked. The thief didn't need it unlocked. Based on real cases.
+
+Pinned comment: iPhone: Settings > Face ID & Passcode > Allow Access When Locked > turn off Control Center. Apple's iCloud guide says a remote erase on an offline device starts the next time it's online. Android: lock-screen quick settings vary by phone. Many Samsung phones have "Lock network and security" under Secure lock settings, and Google's Offline Device Lock locks a phone that goes offline after a theft.
+
+## 1. The photo that gave away her address
+
+Caption: He paid one ninety-nine. They took twelve hundred. Based on real cases.
+
+Pinned comment: FTC, April 2025: fake package delivery problems were the most reported text scam of 2024, and the small "redelivery fee" was a trick to get card details. Got one? Don't tap it. Open the courier's app or type its website yourself. In the US you can forward scam texts to 7726 (SPAM) and report them at ReportFraud.ftc.gov.
+
+## 2. Her PIN was printed on her ID
+
+Caption: It was her son's voice. It wasn't her son. Based on real cases.
+
+Pinned comment: The FBI's advice: create a secret word or phrase with your family, and if a call feels wrong, hang up and call back on a number you know. Source: FBI IC3 alert I-120324-PSA, December 2024.
+
+## 3. Her stolen phone never got the message
+
+Caption: If a friend asks for a code they "sent by mistake", read this first.
+
+Pinned comment: WhatsApp's own advice: "You should never share your WhatsApp verification code with others." Turn on Settings > Account > Two-step verification, so a code alone can't move your account to a new phone.
+
+## 4. The parcel text that cost him his card
+
+Caption: Can you spot it? Look at the address.
+
+Pinned comment: Bitwarden: by default, autofill "fills a saved login only when the site matches the domain stored with that credential". Most password managers work the same way. Real sites sometimes change address too, so when it won't fill, check before you type.
+
+## 5. The call from her son that wasn't her son
+
+Caption: Which one would you have tapped?
+
+Pinned comment: The FBI has warned about unpaid-toll texts since April 2024. FTC figures for 2024: about $470 million reported lost to text scams. Forward scam texts to 7726.
+
+## 6. "Sorry, I sent you a code by mistake"
+
+Caption: He paid for parking and still got a ticket. Here's why. Based on real cases.
+
+Pinned comment: FTC, September 2026: scammers cover real parking-meter QR codes with their own. Check the web address for misspellings before you pay, and report it at ReportFraud.ftc.gov.
+
+## 7. The password manager that refused
+
+Caption: Your boss doesn't need gift cards. Based on real cases.
+
+Pinned comment: FTC: "Know that only scammers will ask for gift card numbers and the PIN." Check with your boss first, using a number or email you know is real.
+
+## 8. Which text is the scam?
+
+Caption: He only needed to see her passcode once. Turn this on before New Year's Eve.
+
+Pinned comment: iPhone: Settings > Face ID & Passcode > Stolen Device Protection (iOS 17.3 and later). Android: search Settings for "Theft protection". Identity Check there needs your fingerprint or face outside trusted places. In public, use Face ID and cover the screen when you type your code.
+
+## 9. The QR code on the parking meter
+
+Caption: If a caller says these seven words, hang up. Based on real cases.
+
+Pinned comment: FTC: "Scammers can make any name or number show up on your caller ID." Lloyds Bank calls "Move your money to a safe account" the seven words that reveal a scammer, and says banks and police will never ask you to move money.
+
+## 10. The boss who needed gift cards
+
+Caption: One leak, six accounts. Count yours.
+
+Pinned comment: Check whether your email has turned up in a known breach at haveibeenpwned.com (free). Then change every reused password, starting with your email.
+
+## 11. He watched her type her passcode
+
+Caption: If your phone ever shows this alert, don't go home first. Based on real cases.
+
+Pinned comment: iPhone shows "[Item] Found Moving With You" (iOS 17.5 and later also flags compatible trackers from other brands). Android 6 and up: Settings > Safety & emergency > Unknown tracker alerts > Scan now. If you feel unsafe, contact local police.
+
+## 12. The seven words
+
+Caption: Merry Christmas. Go check what's sitting in your family chat.
+
+Pinned comment: "Which app? Monday's video."
+
+## 13. The pizza app that cost her her email
+
+Caption: You asked. Disguise is a Pro feature, with 3 free tries. Link in bio.
+
+Pinned comment: Keys are shared in person, or over a channel you trust. Messages are encrypted on your device with ChaCha20-Poly1305. Link in bio.
+
+## 14. "AirTag found moving with you"
+
+Caption: Selling your old phone after Christmas? Do these three things first.
+
+Pinned comment: Apple's steps: back up, unpair your Apple Watch, sign out, then Settings > General > Transfer or Reset iPhone > Erase All Content and Settings, and choose to erase the eSIM too. Android: remove your Google account, then factory reset (menu names vary by phone).
+
+## 15. The grocery list that was a passport number
+
+Caption: No signal, then no email. How a SIM swap works. Based on real cases.
+
+Pinned comment: FCC rules adopted in 2023 require US carriers to use secure authentication before a SIM change or port-out, and to alert customers when one is requested. Ask your carrier about SIM protection or a number lock. The name varies by carrier.
+
+## 16. Obscura: the answer
+
+Caption: Happy New Year. Here's how long it takes to guess one key.
+
+Pinned comment: A random Obscura key is 256 bits, made on your phone. Keys are shared in person or over a channel you trust.
+
+## 17. She sold her old phone. The buyer still got her texts.
+
+Caption: Your password is probably weaker than the table says. Make 2027's a long one.
+
+Pinned comment: Hive Systems' 2025 table assumes a random password, cracked with 12 RTX 5090 graphics cards against bcrypt. A password built from a word and a year is not random, so those times don't apply to it.
+

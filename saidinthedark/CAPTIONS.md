@@ -122,3 +122,51 @@ Caption: Your password is probably weaker than the table says. Make 2027's a lon
 
 Pinned comment: Hive Systems' 2025 table assumes a random password, cracked with 12 RTX 5090 graphics cards against bcrypt. A password built from a word and a year is not random, so those times don't apply to it.
 
+
+## N1. The gift card that was empty (giftdrain, N1_giftdrain.mp4)
+
+Caption: Buying gift cards this week? Check the pack before you pay. Based on real cases.
+
+Pinned comment: US Homeland Security Investigations (HSI) says criminals tamper with gift cards in stores, copy the details and drain the money once someone loads it. Before you pay, check the seal and the PIN cover. Cut or wrinkled? Pick another card.
+
+## N2. He posted a photo of his new keys (keyphoto, N2_keyphoto.mp4)
+
+Caption: A photo of your keys is a copy of your keys. Delete it tonight.
+
+Pinned comment: In 2008, UC San Diego researchers released software that read a key's cuts from a photograph, in one test from about 195 feet away (Sneakey). Knowing the key brand, that is enough to cut a copy. Delete any photo that shows your keys, or blur the cuts.
+
+## N3. Her elf name was her bank's security answer (elfname, N3_elfname.mp4)
+
+Caption: Your elf name is your first pet plus your street. Your bank asks the same two questions.
+
+Pinned comment: The FTC says to use a made-up answer to security questions and treat it like a password. The Better Business Bureau warns that scammers use quiz answers like these to reach accounts. Change yours to a made-up word tonight.
+
+## N4. He found her station in the reflection of her eyes (eyes, N4_eyes.mp4)
+
+Caption: A sharp selfie photographs whatever you're facing. Zoom in on your own eyes before you post.
+
+Pinned comment: In 2019, Japanese police arrested a man for stalking a pop idol; news reports (NBC News) said he zoomed in on her pupils and found a train station reflected in them. Zoom in on your own eyes before you post, or post it later.
+
+## N5. The coat was half price. The shop didn't exist. (fakeshop, N5_fakeshop.mp4)
+
+Caption: An ad in your feed isn't a shop. Search the name with "reviews" before you pay.
+
+Pinned comment: The FTC's April 2026 Data Spotlight says shopping scams were the most reported scam on social media in 2025. Before you pay, search the shop's name with the word "reviews".
+
+## N6. Her ex always knew where she was (exloc, N6_exloc.mp4)
+
+Caption: Sharing never expires on its own. Check who can see your location.
+
+Pinned comment: iPhone: Settings > Privacy & Security > Safety Check (iOS 16 and later) lists the people and apps that can see your location (Apple Personal Safety User Guide). Check your own list tonight.
+
+## N7. Her phone was locked. The thief still read her bank code. (lockcode, N7_lockcode.mp4)
+
+Caption: A locked screen is not a private screen. Hide the text until you unlock.
+
+Pinned comment: iPhone: Settings > Notifications > Show Previews > When Unlocked. Android: Settings > Notifications > Lock screen > hide sensitive content (menu names vary by phone).
+
+## N8. A stranger said her son's name (sonname, N8_sonname.mp4)
+
+Caption: A name is not proof someone knows your family. Take it off the outside of his bag.
+
+Pinned comment: Police child-safety advice (Costa Mesa Police Department): don't put your child's name where it's visible, such as on a backpack. Tonight, move the name to the inside of the bag.

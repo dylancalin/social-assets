@@ -22,49 +22,49 @@ Pinned comment: iPhone: Settings > Face ID & Passcode > Allow Access When Locked
 
 ## 4. The parcel text that cost him his card
 
-Caption: He paid one ninety-nine. They took twelve hundred. Based on real cases.
+Caption: Scam #6 · He paid one ninety-nine. They took twelve hundred. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: FTC, April 2025: fake package delivery problems were the most reported text scam of 2024, and the small "redelivery fee" was a trick to get card details. Got one? Don't tap it. Open the courier's app or type its website yourself. In the US you can forward scam texts to 7726 (SPAM) and report them at ReportFraud.ftc.gov.
 
 ## 5. The call from her son that wasn't her son
 
-Caption: It was her son's voice. It wasn't her son. Based on real cases.
+Caption: Scam #8 · It was her son's voice. It wasn't her son. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: The FBI's advice: create a secret word or phrase with your family, and if a call feels wrong, hang up and call back on a number you know. Source: FBI IC3 alert I-120324-PSA, December 2024.
 
 ## 6. "Sorry, I sent you a code by mistake"
 
-Caption: If a friend asks for a code they "sent by mistake", read this first.
+Caption: Scam #10 · If a friend asks for a code they "sent by mistake", read this first. Follow for a new scam, every day.
 
 Pinned comment: WhatsApp's own advice: "You should never share your WhatsApp verification code with others." Turn on Settings > Account > Two-step verification, so a code alone can't move your account to a new phone.
 
 ## 7. The password manager that refused
 
-Caption: Can you spot it? Look at the address.
+Caption: Scam #16 · Can you spot it? Look at the address. Follow for a new scam, every day.
 
 Pinned comment: Bitwarden: by default, autofill "fills a saved login only when the site matches the domain stored with that credential". Most password managers work the same way. Real sites sometimes change address too, so when it won't fill, check before you type.
 
 ## 8. Which text is the scam?
 
-Caption: Which one would you have tapped?
+Caption: Scam #18 · Which one would you have tapped? Follow for a new scam, every day.
 
 Pinned comment: The FBI has warned about unpaid-toll texts since April 2024. FTC figures for 2024: about $470 million reported lost to text scams. Forward scam texts to 7726.
 
 ## 9. The QR code on the parking meter
 
-Caption: He paid for parking and still got a ticket. Here's why. Based on real cases.
+Caption: Scam #20 · He paid for parking and still got a ticket. Here's why. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: FTC, September 2026: scammers cover real parking-meter QR codes with their own. Check the web address for misspellings before you pay, and report it at ReportFraud.ftc.gov.
 
 ## 10. The boss who needed gift cards
 
-Caption: Your boss doesn't need gift cards. Based on real cases.
+Caption: Scam #22 · Your boss doesn't need gift cards. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: FTC: "Know that only scammers will ask for gift card numbers and the PIN." Check with your boss first, using a number or email you know is real.
 
 ## 11. He watched her type her passcode
 
-Caption: He only needed to see her passcode once. Turn this on before New Year's Eve.
+Caption: Scam #24 · He only needed to see her passcode once. Turn this on before New Year's Eve. Follow for a new scam, every day.
 
 Pinned comment: iPhone: Settings > Face ID & Passcode > Stolen Device Protection (iOS 17.3 and later). Android: search Settings for "Theft protection". Identity Check there needs your fingerprint or face outside trusted places. In public, use Face ID and cover the screen when you type your code.
 
@@ -76,19 +76,19 @@ Pinned comment: FTC: "Scammers can make any name or number show up on your calle
 
 ## 13. The pizza app that cost her her email
 
-Caption: One leak, six accounts. Count yours.
+Caption: Scam #5 · One leak, six accounts. Count yours. Follow for a new scam, every day.
 
 Pinned comment: Check whether your email has turned up in a known breach at haveibeenpwned.com (free). Then change every reused password, starting with your email.
 
 ## 14. "AirTag found moving with you"
 
-Caption: If your phone ever shows this alert, don't go home first. Based on real cases.
+Caption: Scam #27 · If your phone ever shows this alert, don't go home first. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: iPhone shows "[Item] Found Moving With You" (iOS 17.5 and later also flags compatible trackers from other brands). Android 6 and up: Settings > Safety & emergency > Unknown tracker alerts > Scan now. If you feel unsafe, contact local police.
 
 ## 15. The grocery list that was a passport number
 
-Caption: Merry Christmas. Go check what's sitting in your family chat.
+Caption: Scam #37 · Merry Christmas. Go check what's sitting in your family chat. Follow for a new scam, every day.
 
 Pinned comment: "Which app? Monday's video."
 
@@ -100,13 +100,13 @@ Pinned comment: Keys are shared in person, or over a channel you trust. Messages
 
 ## 17. She sold her old phone. The buyer still got her texts.
 
-Caption: Selling your old phone after Christmas? Do these three things first.
+Caption: Scam #39 · Selling your old phone after Christmas? Do these three things first. Follow for a new scam, every day.
 
 Pinned comment: Apple's steps: back up, unpair your Apple Watch, sign out, then Settings > General > Transfer or Reset iPhone > Erase All Content and Settings, and choose to erase the eSIM too. Android: remove your Google account, then factory reset (menu names vary by phone).
 
 ## 18. His phone lost all signal
 
-Caption: No signal, then no email. How a SIM swap works. Based on real cases.
+Caption: Scam #7 · No signal, then no email. How a SIM swap works. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: FCC rules adopted in 2023 require US carriers to use secure authentication before a SIM change or port-out, and to alert customers when one is requested. Ask your carrier about SIM protection or a number lock. The name varies by carrier.
 
@@ -118,55 +118,55 @@ Pinned comment: A random Obscura key is 256 bits, made on your phone. Keys are s
 
 ## 20. New year, new password
 
-Caption: Your password is probably weaker than the table says. Make 2027's a long one.
+Caption: Scam #51 · Your password is probably weaker than the table says. Make 2027's a long one. Follow for a new scam, every day.
 
 Pinned comment: Hive Systems' 2025 table assumes a random password, cracked with 12 RTX 5090 graphics cards against bcrypt. A password built from a word and a year is not random, so those times don't apply to it.
 
 
 ## N1. The gift card that was empty (giftdrain, N1_giftdrain.mp4)
 
-Caption: Buying gift cards this week? Check the pack before you pay. Based on real cases.
+Caption: Scam #9 · Buying gift cards this week? Check the pack before you pay. Based on real cases. Follow for a new scam, every day.
 
 Pinned comment: US Homeland Security Investigations (HSI) says criminals tamper with gift cards in stores, copy the details and drain the money once someone loads it. Before you pay, check the seal and the PIN cover. Cut or wrinkled? Pick another card.
 
 ## N2. He posted a photo of his new keys (keyphoto, N2_keyphoto.mp4)
 
-Caption: A photo of your keys is a copy of your keys. Delete it tonight.
+Caption: Scam #11 · A photo of your keys is a copy of your keys. Delete it tonight. Follow for a new scam, every day.
 
 Pinned comment: In 2008, UC San Diego researchers released software that read a key's cuts from a photograph, in one test from about 195 feet away (Sneakey). Knowing the key brand, that is enough to cut a copy. Delete any photo that shows your keys, or blur the cuts.
 
 ## N3. Her elf name was her bank's security answer (elfname, N3_elfname.mp4)
 
-Caption: Your elf name is your first pet plus your street. Your bank asks the same two questions.
+Caption: Scam #12 · Your elf name is your first pet plus your street. Your bank asks the same two questions. Follow for a new scam, every day.
 
 Pinned comment: The FTC says to use a made-up answer to security questions and treat it like a password. The Better Business Bureau warns that scammers use quiz answers like these to reach accounts. Change yours to a made-up word tonight.
 
 ## N4. He found her station in the reflection of her eyes (eyes, N4_eyes.mp4)
 
-Caption: A sharp selfie photographs whatever you're facing. Zoom in on your own eyes before you post.
+Caption: Scam #13 · A sharp selfie photographs whatever you're facing. Zoom in on your own eyes before you post. Follow for a new scam, every day.
 
 Pinned comment: In 2019, Japanese police arrested a man for stalking a pop idol; news reports (NBC News) said he zoomed in on her pupils and found a train station reflected in them. Zoom in on your own eyes before you post, or post it later.
 
 ## N5. The coat was half price. The shop didn't exist. (fakeshop, N5_fakeshop.mp4)
 
-Caption: An ad in your feed isn't a shop. Search the name with "reviews" before you pay.
+Caption: Scam #14 · An ad in your feed isn't a shop. Search the name with "reviews" before you pay. Follow for a new scam, every day.
 
 Pinned comment: The FTC's April 2026 Data Spotlight says shopping scams were the most reported scam on social media in 2025. Before you pay, search the shop's name with the word "reviews".
 
 ## N6. Her ex always knew where she was (exloc, N6_exloc.mp4)
 
-Caption: Sharing never expires on its own. Check who can see your location.
+Caption: Scam #15 · Sharing never expires on its own. Check who can see your location. Follow for a new scam, every day.
 
 Pinned comment: iPhone: Settings > Privacy & Security > Safety Check (iOS 16 and later) lists the people and apps that can see your location (Apple Personal Safety User Guide). Check your own list tonight.
 
 ## N7. Her phone was locked. The thief still read her bank code. (lockcode, N7_lockcode.mp4)
 
-Caption: A locked screen is not a private screen. Hide the text until you unlock.
+Caption: Scam #17 · A locked screen is not a private screen. Hide the text until you unlock. Follow for a new scam, every day.
 
 Pinned comment: iPhone: Settings > Notifications > Show Previews > When Unlocked. Android: Settings > Notifications > Lock screen > hide sensitive content (menu names vary by phone).
 
 ## N8. A stranger said her son's name (sonname, N8_sonname.mp4)
 
-Caption: A name is not proof someone knows your family. Take it off the outside of his bag.
+Caption: Scam #19 · A name is not proof someone knows your family. Take it off the outside of his bag. Follow for a new scam, every day.
 
 Pinned comment: Police child-safety advice (Costa Mesa Police Department): don't put your child's name where it's visible, such as on a backpack. Tonight, move the name to the inside of the bag.

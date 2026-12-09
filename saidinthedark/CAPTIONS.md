@@ -170,3 +170,15 @@ Pinned comment: iPhone: Settings > Notifications > Show Previews > When Unlocked
 Caption: Scam #19 · A name is not proof someone knows your family. Take it off the outside of his bag. Follow for a new scam, every day.
 
 Pinned comment: Police child-safety advice (Costa Mesa Police Department): don't put your child's name where it's visible, such as on a backpack. Tonight, move the name to the inside of the bag.
+
+## N9. They paid for a Christmas puppy. It never existed. (puppy, N9_puppy.mp4)
+
+Caption: Scam #21 · If the seller won't video chat, move on. Nobody legit requires a gift card. Based on real cases. Follow for a new scam, every day.
+
+Pinned comment: The fees in the video (600 deposit, then 750 for pet insurance, then 850 for a crate) come from a real report to the Better Business Bureau Scam Tracker; the family is a composite. BBB logged 3,969 pet scam reports from January to November 2020, and the median loss was 750 (BBB Puppy Scam Study Update). The FTC says: see the pet by video or in person, never pay by gift card, and use a credit card for the most protection (FTC consumer advice, 25 April 2023). Ask for a video call with the puppy before you pay anything.
+
+## N10. He posted his boarding pass. A stranger read his passport number. (boardingpass, N10_boardingpass.mp4)
+
+Caption: Scam #23 · A boarding pass isn't a souvenir. It's a key to your booking. Delete the post tonight. Follow for a new scam, every day.
+
+Pinned comment: In September 2020 a hacker used the booking reference on a boarding pass Australia's former prime minister posted on Instagram, plus his last name, to open the airline booking page, and found his phone and passport numbers in the page's code (SBS News, 16 Sept 2020; GovInfoSecurity, 17 Sept 2020). The airline said the flaw was fixed, but a booking reference and last name usually let you view a booking online. If you posted a boarding pass, delete it or blur the reference and the barcode.

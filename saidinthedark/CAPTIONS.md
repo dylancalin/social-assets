@@ -182,3 +182,81 @@ Pinned comment: The fees in the video (600 deposit, then 750 for pet insurance, 
 Caption: Scam #23 · A boarding pass isn't a souvenir. It's a key to your booking. Delete the post tonight. Follow for a new scam, every day.
 
 Pinned comment: In September 2020 a hacker used the booking reference on a boarding pass Australia's former prime minister posted on Instagram, plus his last name, to open the airline booking page, and found his phone and passport numbers in the page's code (SBS News, 16 Sept 2020; GovInfoSecurity, 17 Sept 2020). The airline said the flaw was fixed, but a booking reference and last name usually let you view a booking online. If you posted a boarding pass, delete it or blur the reference and the barcode.
+
+## N11. They posted from the airport. The whole internet knew the house was empty. (airport, N11_airport.mp4)
+
+Caption: Scam #25 · A house is only safe while nobody knows it's empty. Save the trip photos as drafts and post them after you're back. Follow for a new scam, every day.
+
+Pinned comment: A Tulsa police sergeant called vacation posts like that an invitation to burglars and advised waiting until you come home to post the pictures (News On 6, "Tulsa Police Warn Against Posting Photos To Social Media During Vacations"). The people in the opening are a composite. Tonight: save the trip photos as drafts, and check that your posts aren't public.
+
+## N12. They arrived at the cabin. Someone else lived there. (cabinrent, N12_cabinrent.mp4)
+
+Caption: Scam #26 · A price that's too good is the bait. Never wire money or pay with a gift card for a rental. Check the address is real and get the contract first. Follow for a new scam, every day.
+
+Pinned comment: The FTC says scammers copy real rental listings and swap in their own contact details, and some list places that don't exist. Never wire money or pay with a gift card for a rental; check the address is real and get the contract before any deposit. The family in the opening is a composite.
+
+## N13. Her flight was cancelled. The number she found belonged to a scammer. (flightnum, N13_flightnum.mp4)
+
+Caption: Scam #28 · Search results can put a scammer's number next to a trusted name. Reach the airline from inside its own app. Follow for a new scam, every day.
+
+Pinned comment: The FTC warns that scammers can place their phone number next to a trusted company name in search results, and you can't tell from the page. Contact the airline from inside its own app, or type its web address yourself and use the number in your booking email. The woman in the opening is a composite.
+
+## N14. She paid at the pump. By evening, her card was being used elsewhere. (pump, N14_pump.mp4)
+
+Caption: Scam #29 · Check the pump's panel seal, wiggle the card reader, and pay inside if you're worried. Follow for a new scam, every day.
+
+Pinned comment: A skimmer is an illegal card reader attached to a payment terminal that copies the card's stripe. The FTC says to check the pump's panel (a security seal reads "void" if it was opened), compare the reader with the others, wiggle it, and use another pump or pay inside if it moves or you're worried. Tonight, check your statement for charges you don't recognize. The woman in the opening is a composite.
+
+## N15. "Hi Mum, I dropped my phone." It sounds like her daughter. It's a stranger. (himum, N15_himum.mp4)
+
+Caption: Scam #30 · Don't send money. Ask who it is, by name, then call them or ask for a voice note. Follow for a new scam, every day.
+
+Pinned comment: The UK consumer group Which? says this scam plays on how close you are to your child. Don't send money: ask who it is by name, then call them, or ask for a voice note. A real child can answer; a scammer can't. The family in the opening is a composite. Send this to Mum.
+
+## N16. The front desk called her room at midnight. It wasn't the front desk. (hotelcall, N16_hotelcall.mp4)
+
+Caption: Scam #31 · A hotel would never make an unsolicited call to your room about money. Hang up and walk down to the real front desk. Follow for a new scam, every day.
+
+Pinned comment: Massachusetts consumer affairs warns that scammers call random hotel rooms, often late at night, claiming a problem with the computer system and asking for a card number. A hotel would never make an unsolicited call to your room about money: hang up, walk down to the real front desk, and tell the staff. The guest in the opening is a composite.
+
+## N17. His car was stolen. The keys never left his hallway. (relay, N17_relay.mp4)
+
+Caption: Scam #32 · Keyless cars can be stolen with a relay device while the key sits inside your home. Keep keys away from the door, or use a signal-blocking pouch. Follow for a new scam, every day.
+
+Pinned comment: A police website in Northern Ireland says thieves only need to be a few metres from the key, even inside your home, with a relay device that fools the car into thinking the key is close. Keep keys out of view and away from the front door, or put them in a signal-blocking pouch. The owner in the opening is a composite.
+
+## N18. She gave to a children's charity. There was no charity. (charity, N18_charity.mp4)
+
+Caption: Scam #33 · Search the charity's name with "scam" or "complaint". Gift cards, crypto, wires and payment apps are red flags. Follow for a new scam, every day.
+
+Pinned comment: The FTC says scammers know December is when people give. Search the charity's name with the word "scam" or "complaint"; a request for a gift card, crypto, wire transfer or payment app is a red flag; pay by credit card or check, and give on the charity's own site after you've looked it up. The donor in the opening is a composite.
+
+## N19. Grandma's new tablet said it had a virus. She called the number on the screen. (tabletvirus, N19_tabletvirus.mp4)
+
+Caption: Scam #34 · Real tech companies never ask you to call a number from a pop-up. Close the window, run a scan, ask someone you trust. Follow for a new scam, every day.
+
+Pinned comment: The FTC says pop-up warnings from real tech companies never ask you to call a number, and that claims your device is infected are a lie used to scare you. Close the window, update your security software and run a scan, or ask someone you trust. Tonight, set up her tablet together. Grandma in the opening is a composite.
+
+## N20. A stranger spoke to her daughter through the bedroom camera. (homecam, N20_homecam.mp4)
+
+Caption: Scam #35 · A camera is only as strong as its password. Give it one you use nowhere else, before it goes on the wall. Follow for a new scam, every day.
+
+Pinned comment: In December 2019 a hacker told an eight-year-old girl in Mississippi, "I'm Santa Claus", through a Ring camera; Ring said accounts can be broken into when the same username and password is reused. Give a new camera a password you use nowhere else, before it goes on the wall. The mother in the opening is a composite; the Mississippi case is real.
+
+## N22. She put the TV box out on the curb. Two nights later, someone came for the TV. (tvbox, N22_tvbox.mp4)
+
+Caption: Scam #41 · A box tells the whole street what you got. Flatten it into the recycling bin or use opaque bags, and set it out only on collection day. Follow for a new scam, every day.
+
+Pinned comment: Police in Clearwater, Florida warn that empty boxes from TVs and game consoles show thieves who got the best loot. Flatten the boxes and put them in the recycling bin, or put the packaging in opaque bags, and set it out only on trash or recycling day. The family in the opening is a composite.
+
+## N23. A buyer paid too much for her unwanted gift. Then asked for the difference back. (overpay, N23_overpay.mp4)
+
+Caption: Scam #42 · A cleared check doesn't mean a good check. Never deposit a check for more than the price, never send the difference back. Follow for a new scam, every day.
+
+Pinned comment: The FTC says a cleared check doesn't mean a good check: it can take weeks to find the fake, and then the bank takes the money back. Never deposit a check for more than the price and never send the difference back. The seller in the opening is a composite.
+
+## N29. "Is this you in this video?" Ten minutes later, her account was gone. (isthisyou, N29_isthisyou.mp4)
+
+Caption: Scam #36 · A hacked friend can send you a fake login page. Use two-step login, ask on a different channel, and let a password manager catch fake sites. Follow for a new scam, every day.
+
+Pinned comment: The security firm Sophos says to use two-step login on every account you can. If a friend's message feels odd, ask them on a different channel, and note that a password manager won't fill in a fake site. The woman in the opening is a composite.

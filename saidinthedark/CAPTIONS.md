@@ -260,3 +260,21 @@ Pinned comment: The FTC says a cleared check doesn't mean a good check: it can t
 Caption: Scam #36 · A hacked friend can send you a fake login page. Use two-step login, ask on a different channel, and let a password manager catch fake sites. Follow for a new scam, every day.
 
 Pinned comment: The security firm Sophos says to use two-step login on every account you can. If a friend's message feels odd, ask them on a different channel, and note that a password manager won't fill in a fake site. The woman in the opening is a composite.
+
+## N21. Her son spent two thousand in a game. On Christmas afternoon. (kidgame, N21_kidgame.mp4)
+
+Caption: Scam #38 · Turn on Ask to Buy (Apple) or purchase approvals (Google Play) before you hand over the gift. Follow for a new scam, every day.
+
+Pinned comment: Apple's Ask to Buy sends every purchase request to a parent to approve, in-app purchases included, and Google Play has purchase approvals too. Turn them on before you hand over the tablet. The family in the opening is a composite.
+
+## N24. "Sorry, wrong number." Weeks later, his savings were gone. (wrongnum, N24_wrongnum.mp4)
+
+Caption: Scam #40 · Even a reply tells them your number works. Don't reply: delete it and report it as junk. Follow for a new scam, every day.
+
+Pinned comment: The FTC says these wrong-number texts are a way to befriend you first; the pitch (often a crypto tip) comes later and the money disappears. Even a reply tells them your number works. Don't reply: delete the text and report it as junk. Only scammers guarantee big money, fast. The people in the opening are a composite.
+
+## N25. Someone got her bank codes. They had her old phone number. (recycled, N25_recycled.mp4)
+
+Caption: Scam #43 · Before you drop a phone number, move every account to the new one. Follow for a new scam, every day.
+
+Pinned comment: Princeton researchers sampled 259 phone numbers and found 215 were recycled and exposed to account takeover, so a new owner can receive the codes meant for you. Before you drop a number, move every account to the new one, or keep the old number as a cheap second line. The woman in the opening is a composite.

@@ -1,311 +1,451 @@
 {
-  "channels": {
-    "tiktok": "6b154c3c5ead0a865d310656",
-    "instagram": "6b154c145ead0a865d310563",
-    "youtube": "6b154c645ead0a865d310757"
+ "channels": {
+  "tiktok": "6b154c3c5ead0a865d310656",
+  "instagram": "6b154c145ead0a865d310563",
+  "youtube": "6b154c645ead0a865d310757"
+ },
+ "posts": [
+  {
+   "id": "P1-01",
+   "date": "2026-12-07",
+   "dueAt": "2026-12-07T21:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-01_16-vs-10.mp4",
+   "tiktok_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #learnontiktok",
+   "instagram_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
+   "youtube_title": "The worst hand in blackjack (the exact math)",
+   "youtube_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #shorts"
   },
-  "posts": [
-    {
-      "id": "P1-01",
-      "date": "2026-12-07",
-      "dueAt": "2026-12-07T21:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-01_16-vs-10.mp4",
-      "tiktok_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #learnontiktok",
-      "instagram_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
-      "youtube_title": "The worst hand in blackjack (the exact math)",
-      "youtube_text": "16 vs 10 is the worst hand in blackjack. Hit and stand both lose. Here are the exact numbers.\n\nMath: 6 decks, dealer stands on soft 17, dealer checks for blackjack. 9+7 vs 10: stand -53.7c, hit -53.5c, surrender -50.0c per $1 bet. Surrender loses the least. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #shorts"
-    },
-    {
-      "id": "P1-02",
-      "date": "2026-12-08",
-      "dueAt": "2026-12-08T00:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-02_uncle-ray-insurance.mp4",
-      "tiktok_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability #learnontiktok",
-      "instagram_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability",
-      "youtube_title": "Why blackjack insurance loses (Uncle Ray, stop)",
-      "youtube_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability #shorts"
-    },
-    {
-      "id": "P1-03",
-      "date": "2026-12-08",
-      "dueAt": "2026-12-08T21:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-03_assume-the-dealer-has-a-ten.mp4",
-      "tiktok_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy",
-      "instagram_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy",
-      "youtube_title": "\"Assume the dealer has a 10\" is wrong",
-      "youtube_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy #shorts"
-    },
-    {
-      "id": "P1-04",
-      "date": "2026-12-09",
-      "dueAt": "2026-12-09T00:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-04_four-soldiers-and-a-calculator.mp4",
-      "tiktok_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory",
-      "instagram_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory",
-      "youtube_title": "The four soldiers who solved blackjack by hand",
-      "youtube_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory #shorts"
-    },
-    {
-      "id": "P1-05",
-      "date": "2026-12-09",
-      "dueAt": "2026-12-09T21:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-05_count-with-me-1.mp4",
-      "tiktok_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames",
-      "instagram_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames",
-      "youtube_title": "Can you count 10 cards? (Hi-Lo challenge)",
-      "youtube_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames #shorts"
-    },
-    {
-      "id": "P1-06",
-      "date": "2026-12-10",
-      "dueAt": "2026-12-10T00:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-06_soft-18-vs-9.mp4",
-      "tiktok_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #learnontiktok",
-      "instagram_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames",
-      "youtube_title": "Soft 18 vs a dealer 9: hit or stand?",
-      "youtube_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #shorts"
-    },
-    {
-      "id": "P1-07",
-      "date": "2026-12-10",
-      "dueAt": "2026-12-10T02:29:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-07_uncle-ray-never-hits-12.mp4",
-      "tiktok_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok",
-      "instagram_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok",
-      "youtube_title": "\"Never hit 12\" is only half right (Uncle Ray)",
-      "youtube_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok #shorts",
-      "postedEarly": "posted 2026-12-10 ~02:30 on all platforms (Dylan asked)"
-    },
-    {
-      "id": "P1-08",
-      "date": "2026-12-10",
-      "dueAt": "2026-12-10T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-08_3-to-2-vs-6-to-5.mp4",
-      "tiktok_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy",
-      "instagram_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy",
-      "youtube_title": "3 to 2 vs 6 to 5: the line that quadruples the house edge",
-      "youtube_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy #shorts"
-    },
-    {
-      "id": "P1-09",
-      "date": "2026-12-11",
-      "dueAt": "2026-12-11T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-09_12-vs-6-vs-7.mp4",
-      "tiktok_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability",
-      "instagram_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability",
-      "youtube_title": "Same 12, opposite play: why 6 and 7 differ",
-      "youtube_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability #shorts"
-    },
-    {
-      "id": "P1-10",
-      "date": "2026-12-11",
-      "dueAt": "2026-12-11T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-10_the-bad-player-myth.mp4",
-      "tiktok_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok",
-      "instagram_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok",
-      "youtube_title": "Did the bad player ruin your blackjack table? (simulated)",
-      "youtube_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok #shorts"
-    },
-    {
-      "id": "P1-11",
-      "date": "2026-12-12",
-      "dueAt": "2026-12-12T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-11_8-8-vs-10.mp4",
-      "tiktok_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames #learnontiktok",
-      "instagram_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames",
-      "youtube_title": "8,8 vs a dealer 10: hit, stand or split?",
-      "youtube_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames #shorts"
-    },
-    {
-      "id": "P1-12",
-      "date": "2026-12-09",
-      "dueAt": "2026-12-09T01:30:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-12_math-professor-casino-rules.mp4",
-      "tiktok_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory",
-      "instagram_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory",
-      "youtube_title": "The math book that made Las Vegas change blackjack",
-      "youtube_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory #shorts",
-      "postedEarly": "posted 2026-12-09 01:30 on all platforms, right after Part 1"
-    },
-    {
-      "id": "P1-13",
-      "date": "2026-12-12",
-      "dueAt": "2026-12-12T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-13_uncle-ray-splits-tens.mp4",
-      "tiktok_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny",
-      "instagram_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny",
-      "youtube_title": "Uncle Ray splits his 20 (please don't)",
-      "youtube_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny #shorts"
-    },
-    {
-      "id": "P1-14",
-      "date": "2026-12-13",
-      "dueAt": "2026-12-13T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-14_count-with-me-2.mp4",
-      "tiktok_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
-      "instagram_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
-      "youtube_title": "Can you count 15 cards in 12 seconds? (Hi-Lo level 2)",
-      "youtube_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
-    },
-    {
-      "id": "P1-15",
-      "date": "2026-12-13",
-      "dueAt": "2026-12-13T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-15_dealer-hand-signals.mp4",
-      "tiktok_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames",
-      "instagram_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames",
-      "youtube_title": "Blackjack hand signals: hit, stand, double, split",
-      "youtube_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames #shorts"
-    },
-    {
-      "id": "P1-16",
-      "date": "2026-12-14",
-      "dueAt": "2026-12-14T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-16_soft-13-vs-5.mp4",
-      "tiktok_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #learnontiktok",
-      "instagram_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames",
-      "youtube_title": "Soft 13 vs a dealer 5: hit, stand or double?",
-      "youtube_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #shorts"
-    },
-    {
-      "id": "P1-17",
-      "date": "2026-12-14",
-      "dueAt": "2026-12-14T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-17_even-money-myth.mp4",
-      "tiktok_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance",
-      "instagram_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance",
-      "youtube_title": "\"Always take even money\" is a myth (the math)",
-      "youtube_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance #shorts"
-    },
-    {
-      "id": "P1-18",
-      "date": "2026-12-15",
-      "dueAt": "2026-12-15T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-18_uncle-ray-wont-double-11.mp4",
-      "tiktok_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames",
-      "instagram_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames",
-      "youtube_title": "Uncle Ray won't double 11 (he should)",
-      "youtube_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames #shorts"
-    },
-    {
-      "id": "P1-19",
-      "date": "2026-12-15",
-      "dueAt": "2026-12-15T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-19_12-hits-13-stands-vs-2.mp4",
-      "tiktok_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames",
-      "instagram_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames",
-      "youtube_title": "Why 12 hits but 13 stands vs a dealer 2",
-      "youtube_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames #shorts"
-    },
-    {
-      "id": "P1-20",
-      "date": "2026-12-16",
-      "dueAt": "2026-12-16T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-20_player-who-took-a-casino-to-court.mp4",
-      "tiktok_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
-      "instagram_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
-      "youtube_title": "The card counter who took a casino to court (True Stories of 21, Part 3)",
-      "youtube_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law #shorts"
-    },
-    {
-      "id": "P1-21",
-      "date": "2026-12-16",
-      "dueAt": "2026-12-16T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-21_9-vs-2.mp4",
-      "tiktok_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames #learnontiktok",
-      "instagram_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames",
-      "youtube_title": "9 vs a dealer 2: hit or double?",
-      "youtube_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames #shorts"
-    },
-    {
-      "id": "P1-22",
-      "date": "2026-12-17",
-      "dueAt": "2026-12-17T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-22_running-vs-true-count.mp4",
-      "tiktok_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok #learnontiktok",
-      "instagram_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok",
-      "youtube_title": "Running count vs true count (Hi-Lo explained)",
-      "youtube_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok #shorts"
-    },
-    {
-      "id": "P1-23",
-      "date": "2026-12-17",
-      "dueAt": "2026-12-17T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-23_uncle-ray-is-due.mp4",
-      "tiktok_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames",
-      "instagram_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames",
-      "youtube_title": "Uncle Ray is \"due\" (the gambler's fallacy)",
-      "youtube_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames #shorts"
-    },
-    {
-      "id": "P1-24",
-      "date": "2026-12-18",
-      "dueAt": "2026-12-18T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-24_dealer-bust-chances.mp4",
-      "tiktok_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
-      "instagram_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
-      "youtube_title": "Dealer bust chance for every upcard (save this chart)",
-      "youtube_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #shorts"
-    },
-    {
-      "id": "P1-25",
-      "date": "2026-12-18",
-      "dueAt": "2026-12-18T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-25_counting-cards-illegal-myth.mp4",
-      "tiktok_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames #learnontiktok",
-      "instagram_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames",
-      "youtube_title": "Is counting cards illegal? (the myth)",
-      "youtube_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames #shorts"
-    },
-    {
-      "id": "P1-26",
-      "date": "2026-12-19",
-      "dueAt": "2026-12-19T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-26_soft-17-vs-2.mp4",
-      "tiktok_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #learnontiktok",
-      "instagram_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames",
-      "youtube_title": "Soft 17 vs a dealer 2: stand or hit?",
-      "youtube_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #shorts"
-    },
-    {
-      "id": "P1-27",
-      "date": "2026-12-19",
-      "dueAt": "2026-12-19T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-27_why-is-it-called-blackjack.mp4",
-      "tiktok_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok",
-      "instagram_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok",
-      "youtube_title": "Why is blackjack called blackjack? (True Stories of 21, Part 4)",
-      "youtube_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok #shorts"
-    },
-    {
-      "id": "P1-28",
-      "date": "2026-12-20",
-      "dueAt": "2026-12-20T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-28_uncle-ray-plays-like-the-dealer.mp4",
-      "tiktok_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames",
-      "instagram_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames",
-      "youtube_title": "Uncle Ray plays like the dealer (the math says no)",
-      "youtube_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames #shorts"
-    },
-    {
-      "id": "P1-29",
-      "date": "2026-12-20",
-      "dueAt": "2026-12-20T23:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-29_count-with-me-3.mp4",
-      "tiktok_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
-      "instagram_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
-      "youtube_title": "Can you count 20 cards in 10 seconds? (Hi-Lo level 3)",
-      "youtube_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
-    },
-    {
-      "id": "P1-30",
-      "date": "2026-12-21",
-      "dueAt": "2026-12-21T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-30_5-hands-players-miss.mp4",
-      "tiktok_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #learnontiktok",
-      "instagram_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames",
-      "youtube_title": "5 blackjack hands players get wrong (score yourself)",
-      "youtube_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #shorts"
-    }
-  ]
+  {
+   "id": "P1-02",
+   "date": "2026-12-08",
+   "dueAt": "2026-12-08T00:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-02_uncle-ray-insurance.mp4",
+   "tiktok_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability #learnontiktok",
+   "instagram_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability",
+   "youtube_title": "Why blackjack insurance loses (Uncle Ray, stop)",
+   "youtube_text": "Uncle Ray takes insurance every time the dealer shows an ace. Nina says no. The math is on her side.\n\nInsurance pays 2 to 1, so it only breaks even if the dealer's hidden card is a ten at least 1 time in 3. In a six-deck game it is 96 out of 309, about 31.1%. Over time that costs about 6.8% of the insurance bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #insurance #cardgames #probability #shorts"
+  },
+  {
+   "id": "P1-03",
+   "date": "2026-12-08",
+   "dueAt": "2026-12-08T21:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-03_assume-the-dealer-has-a-ten.mp4",
+   "tiktok_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy",
+   "instagram_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy",
+   "youtube_title": "\"Assume the dealer has a 10\" is wrong",
+   "youtube_text": "\"Assume the dealer has a 10\" is the most repeated blackjack advice. It's not how the math works.\n\nA ten-value card is 16 of 52 cards = about 31%. Dealer bust rates by upcard (6 decks): 6 about 42%, 10 about 21%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #mathtok #blackjackstrategy #shorts"
+  },
+  {
+   "id": "P1-04",
+   "date": "2026-12-09",
+   "dueAt": "2026-12-09T00:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-04_four-soldiers-and-a-calculator.mp4",
+   "tiktok_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory",
+   "instagram_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory",
+   "youtube_title": "The four soldiers who solved blackjack by hand",
+   "youtube_text": "Before computers, four soldiers solved blackjack with adding machines. Part 2?\n\nBaldwin, Cantey, Maisel and McDermott, Journal of the American Statistical Association, September 1956. The scenes are illustrations, not photos. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #history #mathtok #cardgames #truestory #shorts"
+  },
+  {
+   "id": "P1-05",
+   "date": "2026-12-09",
+   "dueAt": "2026-12-09T21:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-05_count-with-me-1.mp4",
+   "tiktok_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames",
+   "instagram_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames",
+   "youtube_title": "Can you count 10 cards? (Hi-Lo challenge)",
+   "youtube_text": "10 cards, one per second. Comment your count before the end.\n\nAnswer: +2. Cards were K, 4, 7, 2, A, 6, 9, 5, Q, 3, so the running count went -1, 0, 0, +1, 0, +1, +1, +2, +1, +2. This is the Hi-Lo count, legal mental math. Casinos can refuse to deal to counters. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #mentalmath #challenge #cardgames #shorts"
+  },
+  {
+   "id": "P1-06",
+   "date": "2026-12-10",
+   "dueAt": "2026-12-10T00:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-06_soft-18-vs-9.mp4",
+   "tiktok_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #learnontiktok",
+   "instagram_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames",
+   "youtube_title": "Soft 18 vs a dealer 9: hit or stand?",
+   "youtube_text": "Standing on 18 feels safe. Against a 9 it isn't. Did you know this one?\n\nAnswer: hit. Soft 18 vs 9, 10 or A is a hit in basic strategy (6 decks, dealer stands on soft 17: against a 9, hit -9.9c, stand -18.3c per 1 bet). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #shorts"
+  },
+  {
+   "id": "P1-07",
+   "date": "2026-12-10",
+   "dueAt": "2026-12-10T02:29:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-07_uncle-ray-never-hits-12.mp4",
+   "tiktok_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok",
+   "instagram_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok",
+   "youtube_title": "\"Never hit 12\" is only half right (Uncle Ray)",
+   "youtube_text": "\"Never hit 12\" is half right. Which half did you know?\n\n12 busts on 4 of 13 ranks, about 31%. Hit 12 vs 2 and 3, stand vs 4 to 6. Against a 2: hit -25.2c, stand -29.6c per 1 bet (6 decks, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #mathtok #shorts",
+   "postedEarly": "posted 2026-12-10 ~02:30 on all platforms (Dylan asked)"
+  },
+  {
+   "id": "P1-08",
+   "date": "2026-12-10",
+   "dueAt": "2026-12-10T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-08_3-to-2-vs-6-to-5.mp4",
+   "tiktok_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy",
+   "instagram_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy",
+   "youtube_title": "3 to 2 vs 6 to 5: the line that quadruples the house edge",
+   "youtube_text": "The most expensive line on a blackjack table is printed right on the felt.\n\n6:5 adds about 1.4% to the house edge (about 0.5% at 3:2 vs about 1.9% at 6:5, basic strategy, 6 decks). Blackjacks come about once every 21 hands. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackrules #cardgames #mathtok #blackjackstrategy #shorts"
+  },
+  {
+   "id": "P1-09",
+   "date": "2026-12-11",
+   "dueAt": "2026-12-11T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-09_12-vs-6-vs-7.mp4",
+   "tiktok_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability",
+   "instagram_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability",
+   "youtube_title": "Same 12, opposite play: why 6 and 7 differ",
+   "youtube_text": "One card on the dealer's side flips the whole decision.\n\nDealer bust rates (6 decks): 6 about 42%, 7 about 26%. 12 vs 6: stand -15.5c, hit -16.9c. 12 vs 7: stand -47.5c, hit -21.3c (per 1 bet, dealer stands on soft 17). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #mathtok #cardgames #probability #shorts"
+  },
+  {
+   "id": "P1-10",
+   "date": "2026-12-11",
+   "dueAt": "2026-12-11T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-10_the-bad-player-myth.mp4",
+   "tiktok_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok",
+   "instagram_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok",
+   "youtube_title": "Did the bad player ruin your blackjack table? (simulated)",
+   "youtube_text": "The most common argument at a blackjack table, settled.\n\nOther players' choices change which cards you get, but not your odds over time. Simulation: 26 million paired hands, same cards with the third player standing vs hitting a stiff 12 to 16 against a dealer 2 to 6; your result was better in 4.12% of hands and worse in 4.12%, average gap about 0.00 per hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #cardgames #debate #mathtok #shorts"
+  },
+  {
+   "id": "P1-11",
+   "date": "2026-12-12",
+   "dueAt": "2026-12-12T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-11_8-8-vs-10.mp4",
+   "tiktok_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames #learnontiktok",
+   "instagram_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames",
+   "youtube_title": "8,8 vs a dealer 10: hit, stand or split?",
+   "youtube_text": "Two 8s vs a 10. Your gut says no. The math says split.\n\nAnswer: split. 8,8 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack, double after split allowed), average result per 1 bet: split -48.3c (about -47.5c if you may resplit 8s), surrender -50.0c, hit -53.5c, stand -53.7c. Splitting still loses a little, but less than playing 16 does. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #splitting #cardgames #shorts"
+  },
+  {
+   "id": "P1-12",
+   "date": "2026-12-09",
+   "dueAt": "2026-12-09T01:30:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-12_math-professor-casino-rules.mp4",
+   "tiktok_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory",
+   "instagram_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory",
+   "youtube_title": "The math book that made Las Vegas change blackjack",
+   "youtube_text": "The time one math book made Las Vegas rewrite blackjack. Part 2 of True Stories of 21.\n\nEdward O. Thorp: 1961 paper, 1962 book. The April 1, 1964 rule changes, their reversal and the move to multi-deck shoes are from UCI Libraries' Thorp exhibit. The scenes are code-drawn illustrations, not photos. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #history #mathtok #cardcounting #truestory #shorts",
+   "postedEarly": "posted 2026-12-09 01:30 on all platforms, right after Part 1"
+  },
+  {
+   "id": "P1-13",
+   "date": "2026-12-12",
+   "dueAt": "2026-12-12T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-13_uncle-ray-splits-tens.mp4",
+   "tiktok_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny",
+   "instagram_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny",
+   "youtube_title": "Uncle Ray splits his 20 (please don't)",
+   "youtube_text": "Uncle Ray has a 20 and a plan. The plan is bad. Tag your Ray.\n\nNever split tens in basic strategy: stand on 20. Against a dealer 6 (6 decks, dealer stands on soft 17), standing on 20 averages +70c per 1 bet, splitting tens about +57c. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #unclestory #cardgames #funny #shorts"
+  },
+  {
+   "id": "P1-14",
+   "date": "2026-12-13",
+   "dueAt": "2026-12-13T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-14_count-with-me-2.mp4",
+   "tiktok_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "instagram_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "youtube_title": "Can you count 15 cards in 12 seconds? (Hi-Lo level 2)",
+   "youtube_text": "Level 2. 15 cards in 12 seconds. Comment your count before the reveal.\n\nAnswer: +3. Cards were 5, J, 2, 8, 3, K, 6, A, 4, 10, 7, 2, Q, 5, 3, so the running count went 1, 0, 1, 1, 2, 1, 2, 1, 2, 1, 1, 2, 1, 2, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
+  },
+  {
+   "id": "P1-15",
+   "date": "2026-12-13",
+   "dueAt": "2026-12-13T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-15_dealer-hand-signals.mp4",
+   "tiktok_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames",
+   "instagram_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames",
+   "youtube_title": "Blackjack hand signals: hit, stand, double, split",
+   "youtube_text": "Save this before your next casino trip. The dealer will thank you.\n\nIn face-up games the dealer reads your hands, not your words: hit = tap the table next to your cards, stand = wave a flat hand over them, double = second bet beside the first plus one finger, split = second bet plus a V. Etiquette varies by casino, so ask the dealer if unsure. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #etiquette #cardgames #shorts"
+  },
+  {
+   "id": "P1-16",
+   "date": "2026-12-14",
+   "dueAt": "2026-12-14T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-16_soft-13-vs-5.mp4",
+   "tiktok_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #learnontiktok",
+   "instagram_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames",
+   "youtube_title": "Soft 13 vs a dealer 5: hit, stand or double?",
+   "youtube_text": "The double almost nobody makes. Did you know this?\n\nAnswer: double. Soft 13 to 18 double vs a dealer 5 or 6 in basic strategy (A,2 and A,3 vs 5-6; A,4 and A,5 vs 4-6; A,6 and A,7 vs 3-6). A,2 vs 5 (6 decks, dealer stands on soft 17), average result per 1 bet: double +14.0c, hit +13.7c, stand -15.9c. A dealer 5 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #shorts"
+  },
+  {
+   "id": "P1-17",
+   "date": "2026-12-14",
+   "dueAt": "2026-12-14T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-17_even-money-myth.mp4",
+   "tiktok_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance",
+   "instagram_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance",
+   "youtube_title": "\"Always take even money\" is a myth (the math)",
+   "youtube_text": "\"Even money\" sounds like a gift. Here's the math.\n\nEven money = insurance on your blackjack. Basic strategy declines it. With your A and K and the dealer's A out of a 6-deck shoe, 95 of the 309 unseen cards are tens, so the dealer has blackjack 30.7% of the time. Declining pays 1.5 about 69% of the time and pushes otherwise: about 1.04 x your bet on average vs exactly 1.00 for even money. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #mathtok #cardgames #insurance #shorts"
+  },
+  {
+   "id": "P1-18",
+   "date": "2026-12-15",
+   "dueAt": "2026-12-15T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-18_uncle-ray-wont-double-11.mp4",
+   "tiktok_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames",
+   "instagram_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames",
+   "youtube_title": "Uncle Ray won't double 11 (he should)",
+   "youtube_text": "The one time Uncle Ray plays it safe is the one time he shouldn't.\n\nDouble 11 vs 2 to 10 (6 decks, dealer stands on soft 17; vs an ace the chart says hit, and where the dealer hits soft 17 you double it too). 4 of 13 ranks (10, J, Q, K) give you 21 on one card, and a dealer 6 busts about 42%. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #unclestory #cardgames #shorts"
+  },
+  {
+   "id": "P1-19",
+   "date": "2026-12-15",
+   "dueAt": "2026-12-15T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-19_12-hits-13-stands-vs-2.mp4",
+   "tiktok_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames",
+   "instagram_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames",
+   "youtube_title": "Why 12 hits but 13 stands vs a dealer 2",
+   "youtube_text": "One point flips the whole decision. Blackjack is full of these.\n\n12 busts on 10, J, Q, K (4 of 13 ranks, about 31%); 13 also busts on a 9 (5 of 13, about 38%). Against a dealer 2 (6 decks, dealer stands on soft 17), average result per 1 bet: 12: hit -25.2c, stand -29.6c; 13: stand -29.6c, hit -30.7c. Both are close calls, which is why you learn the chart. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #mathtok #probability #blackjackstrategy #cardgames #shorts"
+  },
+  {
+   "id": "P1-20",
+   "date": "2026-12-16",
+   "dueAt": "2026-12-16T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-20_player-who-took-a-casino-to-court.mp4",
+   "tiktok_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
+   "instagram_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
+   "youtube_title": "The card counter who took a casino to court (True Stories of 21, Part 3)",
+   "youtube_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law #shorts"
+  },
+  {
+   "id": "P1-21",
+   "date": "2026-12-16",
+   "dueAt": "2026-12-16T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-21_9-vs-2.mp4",
+   "tiktok_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames #learnontiktok",
+   "instagram_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames",
+   "youtube_title": "9 vs a dealer 2: hit or double?",
+   "youtube_text": "9 vs a dealer 2. Feels like a double. It's closer than you think.\n\nAnswer: hit, by a small margin. 9 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +7.8c, double +7.0c, stand -29.0c. A dealer 2 busts about 35% (before the dealer checks for blackjack). Against a 3 the double comes out ahead: 9 vs 3: double +13.3c, hit +10.8c. Rule: double hard 9 against a dealer 3 to 6, otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #doubledown #cardgames #shorts"
+  },
+  {
+   "id": "P1-22",
+   "date": "2026-12-17",
+   "dueAt": "2026-12-17T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-22_running-vs-true-count.mp4",
+   "tiktok_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok #learnontiktok",
+   "instagram_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok",
+   "youtube_title": "Running count vs true count (Hi-Lo explained)",
+   "youtube_text": "A +6 count can mean a lot or almost nothing. Comment the true count.\n\nAnswer: +3. True count = running count divided by decks left, so +12 with 4 decks left is +3 (and the example, +6 with 3 decks left, is +2). The same +6 is a lot with 1 deck left and little with 6. Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #blackjack #mathtok #shorts"
+  },
+  {
+   "id": "P1-23",
+   "date": "2026-12-17",
+   "dueAt": "2026-12-17T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-23_uncle-ray-is-due.mp4",
+   "tiktok_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames",
+   "instagram_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames",
+   "youtube_title": "Uncle Ray is \"due\" (the gambler's fallacy)",
+   "youtube_text": "Uncle Ray lost 5 in a row, so he's \"due\". Tag your Ray.\n\nEvery hand is independent: losing five in a row doesn't make the sixth any more likely to go your way. Doubling after every loss (bets of 1, 2, 4, 8, 16, 32) means six losses put you down 63 units, and the next bet is 64 just to finish 1 unit ahead. Nina sets a limit before she sits down and keeps it. If gambling stops being fun, free help in the US: 1-800-GAMBLER. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #gamblersfallacy #unclestory #mathtok #cardgames #shorts"
+  },
+  {
+   "id": "P1-24",
+   "date": "2026-12-18",
+   "dueAt": "2026-12-18T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-24_dealer-bust-chances.mp4",
+   "tiktok_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
+   "instagram_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability",
+   "youtube_title": "Dealer bust chance for every upcard (save this chart)",
+   "youtube_text": "Save this: the dealer's bust chance for every upcard.\n\nDealer bust chance by upcard (6 decks, dealer stands on soft 17, before the dealer checks for blackjack): 2 35%, 3 37%, 4 40%, 5 42%, 6 42%, 7 26%, 8 24%, 9 23%, 10 21%, A 12%. (After the dealer checks for blackjack the ten is 23.0% and the ace 16.7%.) Rule of thumb: against a weak 2 to 6, stand on 13 or more (12 stands only against 4, 5, 6) and double more often; against 7 to A, hit until 17. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #blackjackmath #cardgames #probability #shorts"
+  },
+  {
+   "id": "P1-25",
+   "date": "2026-12-18",
+   "dueAt": "2026-12-18T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-25_counting-cards-illegal-myth.mp4",
+   "tiktok_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames #learnontiktok",
+   "instagram_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames",
+   "youtube_title": "Is counting cards illegal? (the myth)",
+   "youtube_text": "Is counting cards illegal? Not in your head. A device is a different story.\n\nIn the US, keeping track of cards in your head is not a crime. Using a device to help you count is against the law in places like Nevada, and casinos can still ask counters to stop playing blackjack. Laws and casino policies differ by place and change over time; this is not legal advice. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #cardcounting #blackjackmyths #cardgames #shorts"
+  },
+  {
+   "id": "P1-26",
+   "date": "2026-12-19",
+   "dueAt": "2026-12-19T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-26_soft-17-vs-2.mp4",
+   "tiktok_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #learnontiktok",
+   "instagram_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames",
+   "youtube_title": "Soft 17 vs a dealer 2: stand or hit?",
+   "youtube_text": "A,6 vs a dealer 2. Stand, obviously? Not so fast.\n\nAnswer: hit. A,6 vs 2 (6 decks, dealer stands on soft 17), average result per 1 bet: hit +0.1c, double -0.4c, stand -15.0c. Standing on 17 comes out ahead only when the dealer busts: ahead 35.4%, push 14.0%, behind 50.6%. A,6 can't bust on one card (no total over 21). Rule: double soft 17 against a dealer 3 to 6 (A,6 vs 3: double +5.8c, hit +3.0c), otherwise hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #softhands #cardgames #shorts"
+  },
+  {
+   "id": "P1-27",
+   "date": "2026-12-19",
+   "dueAt": "2026-12-19T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-27_why-is-it-called-blackjack.mp4",
+   "tiktok_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok",
+   "instagram_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok",
+   "youtube_title": "Why is blackjack called blackjack? (True Stories of 21, Part 4)",
+   "youtube_text": "Why is it called blackjack? The famous answer is probably wrong. True Stories of 21, Part 4.\n\nSources: Wikipedia's Blackjack article. The popular story (a 10 to 1 payout for the ace of spades with a black jack) is the famous explanation; French card historian Thierry Depaulis found no evidence of that payout and links the name to the Klondike gold rush (1896-99). Cervantes' \"Rinconete y Cortadillo\" (written 1601-02) describes a game called la veintiuna, twenty-one, where the ace counts as 1 or 11. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-28",
+   "date": "2026-12-20",
+   "dueAt": "2026-12-20T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-28_uncle-ray-plays-like-the-dealer.mp4",
+   "tiktok_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames",
+   "instagram_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames",
+   "youtube_title": "Uncle Ray plays like the dealer (the math says no)",
+   "youtube_text": "Uncle Ray plays exactly like the dealer. What could go wrong? Tag your Ray.\n\nCopying the dealer (hit to 17, never double, never split, never stand on a weak dealer card) gives the house an edge of about 5.7% (exact 6-deck calculation: 5.67%). Basic strategy is about 0.4% (0.44%, simulation figures from scoresandstats.com), so copying the dealer is more than ten times worse. You act first, so if you both bust the dealer still takes your bet. A dealer 5 busts about 42% of the time, which is why basic strategy stands on a stiff hand against it. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #mathtok #cardgames #shorts"
+  },
+  {
+   "id": "P1-29",
+   "date": "2026-12-20",
+   "dueAt": "2026-12-20T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-29_count-with-me-3.mp4",
+   "tiktok_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "instagram_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "youtube_title": "Can you count 20 cards in 10 seconds? (Hi-Lo level 3)",
+   "youtube_text": "Level 3. 20 cards, half a second each. Comment your count before the reveal.\n\nAnswer: +1. Cards were 3, K, 5, 5, 9, A, 2, J, 6, 4, 7, Q, 10, 3, 8, 2, A, 6, K, K, so the running count went 1, 0, 1, 2, 2, 1, 2, 1, 2, 3, 3, 2, 1, 2, 2, 3, 2, 3, 2, 1 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
+  },
+  {
+   "id": "P1-30",
+   "date": "2026-12-21",
+   "dueAt": "2026-12-21T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-30_5-hands-players-miss.mp4",
+   "tiktok_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #learnontiktok",
+   "instagram_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames",
+   "youtube_title": "5 blackjack hands players get wrong (score yourself)",
+   "youtube_text": "5 hands players often get wrong. Keep score, then comment your score.\n\nAnswers (6 decks, dealer stands on soft 17, dealer checks for blackjack), average result per 1 bet: 9+7 vs 10: surrender -50.0c, hit -53.5c, stand -53.7c. Soft 18 vs 9: hit -9.9c, stand -18.3c. 12 vs 2: hit -25.2c, stand -29.6c. 8,8 vs 10: split (-48.3c, better than hit -53.5c or stand -53.7c). Insurance: no, it costs about 6.8% of the insurance bet (with an ace up the hole card is a ten about 31.1% of the time). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #shorts"
+  },
+  {
+   "id": "P1-31",
+   "date": "2026-12-21",
+   "dueAt": "2026-12-21T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-31_true-stories-5-shuffle-machine.mp4",
+   "tiktok_text": "A magician turned mathematician tested a casino shuffling machine. It failed his test. True Stories of 21, Part 5.\n\nSources: Persi Diaconis left home at 14 to travel with magician Dai Vernon and later became a statistics professor at Stanford (Wikipedia). Bayer & Diaconis, \"Trailing the Dovetail Shuffle to Its Lair\" (1992): about 7 riffle shuffles mix a 52-card deck. Diaconis, Fulman & Holmes, \"Analysis of casino shelf shuffling machines\" (Annals of Applied Probability, 2013): after one pass through a 10-shelf machine a careful guesser gets about 9.5 of 52 cards right, against about 4.5 for a well-mixed deck; they recommended two passes. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #mathtok #cardgames",
+   "instagram_text": "A magician turned mathematician tested a casino shuffling machine. It failed his test. True Stories of 21, Part 5.\n\nSources: Persi Diaconis left home at 14 to travel with magician Dai Vernon and later became a statistics professor at Stanford (Wikipedia). Bayer & Diaconis, \"Trailing the Dovetail Shuffle to Its Lair\" (1992): about 7 riffle shuffles mix a 52-card deck. Diaconis, Fulman & Holmes, \"Analysis of casino shelf shuffling machines\" (Annals of Applied Probability, 2013): after one pass through a 10-shelf machine a careful guesser gets about 9.5 of 52 cards right, against about 4.5 for a well-mixed deck; they recommended two passes. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #mathtok #cardgames",
+   "youtube_title": "The magician who tested a casino shuffling machine (True Stories of 21, Part 5)",
+   "youtube_text": "A magician turned mathematician tested a casino shuffling machine. It failed his test. True Stories of 21, Part 5.\n\nSources: Persi Diaconis left home at 14 to travel with magician Dai Vernon and later became a statistics professor at Stanford (Wikipedia). Bayer & Diaconis, \"Trailing the Dovetail Shuffle to Its Lair\" (1992): about 7 riffle shuffles mix a 52-card deck. Diaconis, Fulman & Holmes, \"Analysis of casino shelf shuffling machines\" (Annals of Applied Probability, 2013): after one pass through a 10-shelf machine a careful guesser gets about 9.5 of 52 cards right, against about 4.5 for a well-mixed deck; they recommended two passes. The scenes are code-drawn illustrations, not photos. Educational only, 18+.\n\n#blackjack #history #truestory #mathtok #cardgames #shorts"
+  },
+  {
+   "id": "P1-32",
+   "date": "2026-12-22",
+   "dueAt": "2026-12-22T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-32_16-vs-7.mp4",
+   "tiktok_text": "16 vs a dealer 7. Most people stand here. What would you do?\n\nAnswer: hit. 10+6 vs 7 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -40.9c, stand -47.7c per 1 bet. A dealer 7 busts only about 26% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "16 vs a dealer 7. Most people stand here. What would you do?\n\nAnswer: hit. 10+6 vs 7 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -40.9c, stand -47.7c per 1 bet. A dealer 7 busts only about 26% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "16 vs a dealer 7: hit or stand?",
+   "youtube_text": "16 vs a dealer 7. Most people stand here. What would you do?\n\nAnswer: hit. 10+6 vs 7 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -40.9c, stand -47.7c per 1 bet. A dealer 7 busts only about 26% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-33",
+   "date": "2026-12-22",
+   "dueAt": "2026-12-22T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-33_uncle-ray-never-splits-18.mp4",
+   "tiktok_text": "Uncle Ray never splits 18. Against a 9, he should. Tag your Ray.\n\n9,9 vs 9 (6 decks, dealer stands on soft 17, double after split allowed): split -9.5c, stand -18.5c per 1 bet. A dealer 9 finishes on 19, 20 or 21 about 54% of the time (19 alone about 35%), so 18 is usually behind. Against a 7, stand on 9,9 (+40.0c vs split +36.9c). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames",
+   "instagram_text": "Uncle Ray never splits 18. Against a 9, he should. Tag your Ray.\n\n9,9 vs 9 (6 decks, dealer stands on soft 17, double after split allowed): split -9.5c, stand -18.5c per 1 bet. A dealer 9 finishes on 19, 20 or 21 about 54% of the time (19 alone about 35%), so 18 is usually behind. Against a 7, stand on 9,9 (+40.0c vs split +36.9c). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames",
+   "youtube_title": "Uncle Ray never splits 18 (against a 9 he should)",
+   "youtube_text": "Uncle Ray never splits 18. Against a 9, he should. Tag your Ray.\n\n9,9 vs 9 (6 decks, dealer stands on soft 17, double after split allowed): split -9.5c, stand -18.5c per 1 bet. A dealer 9 finishes on 19, 20 or 21 about 54% of the time (19 alone about 35%), so 18 is usually behind. Against a 7, stand on 9,9 (+40.0c vs split +36.9c). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames #shorts"
+  },
+  {
+   "id": "P1-34",
+   "date": "2026-12-23",
+   "dueAt": "2026-12-23T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-34_count-with-me-4.mp4",
+   "tiktok_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "instagram_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "youtube_title": "Count 24 cards, two at a time (Hi-Lo level 4)",
+   "youtube_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
+  },
+  {
+   "id": "P1-35",
+   "date": "2026-12-23",
+   "dueAt": "2026-12-23T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-35_11-vs-10.mp4",
+   "tiktok_text": "11 vs a dealer 10. Most people just hit. Would you double?\n\nAnswer: double. 6+5 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): double +17.9c, hit +11.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "11 vs a dealer 10. Most people just hit. Would you double?\n\nAnswer: double. 6+5 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): double +17.9c, hit +11.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "11 vs a dealer 10: hit or double?",
+   "youtube_text": "11 vs a dealer 10. Most people just hit. Would you double?\n\nAnswer: double. 6+5 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): double +17.9c, hit +11.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-36",
+   "date": "2026-12-24",
+   "dueAt": "2026-12-24T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-36_4-4-vs-5.mp4",
+   "tiktok_text": "Two 4s vs a dealer 5. Hit, double or split?\n\nAnswer: split, where you can double after splitting. 4,4 vs 5 (6 decks, dealer stands on soft 17, double after split): split +10.7c, hit +8.4c, double +2.8c per 1 bet. If the table does not allow doubling after a split, hit. A dealer 5 busts about 42% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "Two 4s vs a dealer 5. Hit, double or split?\n\nAnswer: split, where you can double after splitting. 4,4 vs 5 (6 decks, dealer stands on soft 17, double after split): split +10.7c, hit +8.4c, double +2.8c per 1 bet. If the table does not allow doubling after a split, hit. A dealer 5 busts about 42% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "Two 4s vs a dealer 5: hit, double or split?",
+   "youtube_text": "Two 4s vs a dealer 5. Hit, double or split?\n\nAnswer: split, where you can double after splitting. 4,4 vs 5 (6 decks, dealer stands on soft 17, double after split): split +10.7c, hit +8.4c, double +2.8c per 1 bet. If the table does not allow doubling after a split, hit. A dealer 5 busts about 42% of the time. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-37",
+   "date": "2026-12-24",
+   "dueAt": "2026-12-24T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-37_uncle-ray-never-doubles-soft.mp4",
+   "tiktok_text": "Uncle Ray never doubles a soft hand. Against a 6, he should. Tag your Ray.\n\nA,7 vs 6 (6 decks, dealer stands on soft 17): double +38.3c, stand +28.1c, hit +19.1c per 1 bet. A dealer 6 busts about 42% of the time, and one card can't bust a soft 18. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames",
+   "instagram_text": "Uncle Ray never doubles a soft hand. Against a 6, he should. Tag your Ray.\n\nA,7 vs 6 (6 decks, dealer stands on soft 17): double +38.3c, stand +28.1c, hit +19.1c per 1 bet. A dealer 6 busts about 42% of the time, and one card can't bust a soft 18. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames",
+   "youtube_title": "Uncle Ray won't double soft 18 (against a 6 he should)",
+   "youtube_text": "Uncle Ray never doubles a soft hand. Against a 6, he should. Tag your Ray.\n\nA,7 vs 6 (6 decks, dealer stands on soft 17): double +38.3c, stand +28.1c, hit +19.1c per 1 bet. A dealer 6 busts about 42% of the time, and one card can't bust a soft 18. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames #shorts"
+  },
+  {
+   "id": "P1-38",
+   "date": "2026-12-25",
+   "dueAt": "2026-12-25T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-38_10-vs-ace.mp4",
+   "tiktok_text": "10 vs a dealer ace. Do you double?\n\nAnswer: just hit. 6+4 vs A (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit +8.1c, double -0.6c per 1 bet. Against 2 to 9, 10 is a double. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "10 vs a dealer ace. Do you double?\n\nAnswer: just hit. 6+4 vs A (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit +8.1c, double -0.6c per 1 bet. Against 2 to 9, 10 is a double. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "10 vs a dealer ace: double or hit?",
+   "youtube_text": "10 vs a dealer ace. Do you double?\n\nAnswer: just hit. 6+4 vs A (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit +8.1c, double -0.6c per 1 bet. Against 2 to 9, 10 is a double. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-39",
+   "date": "2026-12-25",
+   "dueAt": "2026-12-25T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-39_5-5-vs-9.mp4",
+   "tiktok_text": "Two 5s vs a dealer 9. Would you split them?\n\nAnswer: never split 5s. Two 5s are a 10, so double. 5,5 vs 9 (6 decks, dealer stands on soft 17): double +14.9c, hit +11.7c, split -52.8c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "Two 5s vs a dealer 9. Would you split them?\n\nAnswer: never split 5s. Two 5s are a 10, so double. 5,5 vs 9 (6 decks, dealer stands on soft 17): double +14.9c, hit +11.7c, split -52.8c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "Two 5s vs a 9: split them?",
+   "youtube_text": "Two 5s vs a dealer 9. Would you split them?\n\nAnswer: never split 5s. Two 5s are a 10, so double. 5,5 vs 9 (6 decks, dealer stands on soft 17): double +14.9c, hit +11.7c, split -52.8c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-40",
+   "date": "2026-12-26",
+   "dueAt": "2026-12-26T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-40_count-with-me-5.mp4",
+   "tiktok_text": "Level 5. 30 cards, the fastest yet. Comment your count before the reveal.\n\nAnswer: +3. Cards: 3, 10, 7, 9, A, 2, 5, 9, K, 3, 2, 4, 2, 6, Q, 10, 7, 5, J, K, 4, 6, 2, 5, J, 10, 9, 4, 10, A. Running count: 1, 0, 0, 0, -1, 0, 1, 1, 0, 1, 2, 3, 4, 5, 4, 3, 3, 4, 3, 2, 3, 4, 5, 6, 5, 4, 4, 5, 4, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "instagram_text": "Level 5. 30 cards, the fastest yet. Comment your count before the reveal.\n\nAnswer: +3. Cards: 3, 10, 7, 9, A, 2, 5, 9, K, 3, 2, 4, 2, 6, Q, 10, 7, 5, J, K, 4, 6, 2, 5, J, 10, 9, 4, 10, A. Running count: 1, 0, 0, 0, -1, 0, 1, 1, 0, 1, 2, 3, 4, 5, 4, 3, 3, 4, 3, 2, 3, 4, 5, 6, 5, 4, 4, 5, 4, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+   "youtube_title": "Can you count 30 cards? (Hi-Lo level 5)",
+   "youtube_text": "Level 5. 30 cards, the fastest yet. Comment your count before the reveal.\n\nAnswer: +3. Cards: 3, 10, 7, 9, A, 2, 5, 9, K, 3, 2, 4, 2, 6, Q, 10, 7, 5, J, K, 4, 6, 2, 5, J, 10, 9, 4, 10, A. Running count: 1, 0, 0, 0, -1, 0, 1, 1, 0, 1, 2, 3, 4, 5, 4, 3, 3, 4, 3, 2, 3, 4, 5, 6, 5, 4, 4, 5, 4, 3 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
+  },
+  {
+   "id": "P1-41",
+   "date": "2026-12-26",
+   "dueAt": "2026-12-26T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-41_6-6-vs-2.mp4",
+   "tiktok_text": "12 vs a dealer 2, but it's two 6s. What's the play?\n\nAnswer: split, where you can double after splitting. 6,6 vs 2 (6 decks, dealer stands on soft 17, double after split): split -20.6c, hit -25.3c, stand -28.8c per 1 bet. If the table does not allow doubling after a split, hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "12 vs a dealer 2, but it's two 6s. What's the play?\n\nAnswer: split, where you can double after splitting. 6,6 vs 2 (6 decks, dealer stands on soft 17, double after split): split -20.6c, hit -25.3c, stand -28.8c per 1 bet. If the table does not allow doubling after a split, hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "12 vs a 2, but it's two 6s: what's the play?",
+   "youtube_text": "12 vs a dealer 2, but it's two 6s. What's the play?\n\nAnswer: split, where you can double after splitting. 6,6 vs 2 (6 decks, dealer stands on soft 17, double after split): split -20.6c, hit -25.3c, stand -28.8c per 1 bet. If the table does not allow doubling after a split, hit. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-42",
+   "date": "2026-12-27",
+   "dueAt": "2026-12-27T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-42_2-2-vs-7.mp4",
+   "tiktok_text": "Two 2s vs a dealer 7. Hit or split?\n\nAnswer: split. 2,2 vs 7 (6 decks, dealer stands on soft 17, double after split): split -0.5c, hit -8.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "Two 2s vs a dealer 7. Hit or split?\n\nAnswer: split. 2,2 vs 7 (6 decks, dealer stands on soft 17, double after split): split -0.5c, hit -8.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "Two 2s vs a dealer 7: hit or split?",
+   "youtube_text": "Two 2s vs a dealer 7. Hit or split?\n\nAnswer: split. 2,2 vs 7 (6 decks, dealer stands on soft 17, double after split): split -0.5c, hit -8.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-43",
+   "date": "2026-12-27",
+   "dueAt": "2026-12-27T23:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-43_14-vs-10.mp4",
+   "tiktok_text": "14 vs a dealer 10. Stand, hit or surrender?\n\nAnswer: hit. 10+4 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -46.3c, surrender -50.0c, stand -54.0c per 1 bet. Late surrender is the better play only for 15 vs 10 and 16 vs 9, 10 or ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #learnontiktok",
+   "instagram_text": "14 vs a dealer 10. Stand, hit or surrender?\n\nAnswer: hit. 10+4 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -46.3c, surrender -50.0c, stand -54.0c per 1 bet. Late surrender is the better play only for 15 vs 10 and 16 vs 9, 10 or ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
+   "youtube_title": "14 vs a dealer 10: stand, hit or surrender?",
+   "youtube_text": "14 vs a dealer 10. Stand, hit or surrender?\n\nAnswer: hit. 10+4 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): hit -46.3c, surrender -50.0c, stand -54.0c per 1 bet. Late surrender is the better play only for 15 vs 10 and 16 vs 9, 10 or ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+  },
+  {
+   "id": "P1-44",
+   "date": "2026-12-28",
+   "dueAt": "2026-12-28T02:00:00+02:00",
+   "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-44_soft-18-vs-3.mp4",
+   "tiktok_text": "Soft 18 again. This time the dealer shows a 3. What's the play?\n\nAnswer: double. A,7 vs 3 (6 decks, dealer stands on soft 17): double +17.9c, stand +15.1c, hit +9.1c per 1 bet. Soft 18: double vs 3 to 6, stand vs 2, 7 and 8, hit vs 9, 10 and ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #mathtok",
+   "instagram_text": "Soft 18 again. This time the dealer shows a 3. What's the play?\n\nAnswer: double. A,7 vs 3 (6 decks, dealer stands on soft 17): double +17.9c, stand +15.1c, hit +9.1c per 1 bet. Soft 18: double vs 3 to 6, stand vs 2, 7 and 8, hit vs 9, 10 and ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #mathtok",
+   "youtube_title": "Soft 18 vs a dealer 3: hit, stand or double?",
+   "youtube_text": "Soft 18 again. This time the dealer shows a 3. What's the play?\n\nAnswer: double. A,7 vs 3 (6 decks, dealer stands on soft 17): double +17.9c, stand +15.1c, hit +9.1c per 1 bet. Soft 18: double vs 3 to 6, stand vs 2, 7 and 8, hit vs 9, 10 and ace. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #soft18 #cardgames #mathtok #shorts"
+  }
+ ]
 }

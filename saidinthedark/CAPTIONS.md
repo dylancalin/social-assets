@@ -170,3 +170,39 @@ Pinned comment: iPhone: Settings > Notifications > Show Previews > When Unlocked
 Caption: Scam #19 · A name is not proof someone knows your family. Take it off the outside of his bag. Follow for a new scam, every day.
 
 Pinned comment: Police child-safety advice (Costa Mesa Police Department): don't put your child's name where it's visible, such as on a backpack. Tonight, move the name to the inside of the bag.
+
+## S44. Crack a password: same attack, two passwords (crackpw, S44_crackpw.mp4)
+
+Caption: Scam #44 · Same attack, two passwords. Only one held. Make yours four random words. Follow for a new scam, every day.
+
+Pinned comment: Speed from the Hive Systems 2025 password table (bcrypt, 12x RTX 5090): 8 random lowercase letters fall in about 3 weeks. At that speed, trying every mix of 4 words from a 7,776-word list takes about 1,000 years. The round 1 guess list is simplified.
+
+## S45. One leaked password, five apps (reuse, S45_reuse.mp4)
+
+Caption: Scam #45 · One leaked password opened all 5 apps. Give every account its own. Follow for a new scam, every day.
+
+Pinned comment: Bots take passwords leaked in one breach and try them on other sites. A password manager makes a different one for every account. Then turn on two-step login for your email first.
+
+## S46. Phish a login: the page looked real (phish, S46_phish.mp4)
+
+Caption: Scam #46 · The page looked real. The address didn't. Let a password manager fill it in. Follow for a new scam, every day.
+
+Pinned comment: A password manager only autofills on the exact address it saved. If it won't fill, stop and check the address. Log in from the app or by typing the address yourself, never from a link in a text.
+
+## S47. Same stolen password, two accounts (twostep, S47_twostep.mp4)
+
+Caption: Scam #47 · Same stolen password. Only one account opened. Turn on two-step login tonight. Follow for a new scam, every day.
+
+Pinned comment: Start with your email, because it can reset everything else. An authenticator app or a passkey is stronger than codes by text. Never read a code out to anyone.
+
+## S48. Swap a SIM: they took her number, not her codes (simswap, S48_simswap.mp4)
+
+Caption: Scam #48 · They took her number. They still couldn't get in. Follow for a new scam, every day.
+
+Pinned comment: Ask your carrier for a port-out lock or account PIN, and move important accounts from text codes to an authenticator app. FCC rules adopted in 2023 require carriers to verify you before moving your number.
+
+## S49. Hijack a QR: the sticker on the parking meter (qrsticker, S49_qrsticker.mp4)
+
+Caption: Scam #49 · Paying for parking? Don't scan the sticker. Follow for a new scam, every day.
+
+Pinned comment: Scammers stick fake QR codes over the real ones on parking meters. Pay in the city's official app or on a website you type yourself, and look for stickers that peel or sit on top.

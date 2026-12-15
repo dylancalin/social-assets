@@ -348,14 +348,16 @@
       "youtube_text": "Uncle Ray never splits 18. Against a 9, he should. Tag your Ray.\n\n9,9 vs 9 (6 decks, dealer stands on soft 17, double after split allowed): split -9.5c, stand -18.5c per 1 bet. A dealer 9 finishes on 19, 20 or 21 about 54% of the time (19 alone about 35%), so 18 is usually behind. Against a 7, stand on 9,9 (+40.0c vs split +36.9c). Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackmyths #unclestory #blackjackstrategy #cardgames #shorts"
     },
     {
-      "id": "P1-34",
+      "id": "SIM-02",
       "date": "2026-12-23",
       "dueAt": "2026-12-23T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-34_count-with-me-4.mp4",
-      "tiktok_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2 (2-6 count +1, 7-9 count 0, 10-A count -1). Card math for fun.\n\n#mentalmath #brainteaser #challenge #cardgames #math",
-      "instagram_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
-      "youtube_title": "Count 24 cards, two at a time (Hi-Lo level 4)",
-      "youtube_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
+      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/sim/SIM-02_uncle-ray-vs-the-chart.mp4",
+      "tiktok_text": "Uncle Ray copies the dealer's moves. Nina follows the chart. We simulated 100,000 of each. The gap is wild.\n\n#math #probability #statistics #simulation #cardgames #didyouknow",
+      "instagram_text": "Uncle Ray plays like the dealer: hit to 17, never double, never split. Nina plays the chart. We ran 100,000 of each for 1,000 hands.\n\nRay wins 41% of hands, Nina 42%, yet the average Ray lost 561 chips and the average Nina 56. When you both bust, you lose (8% of hands), and Ray's best hands never pay double. Our own simulation: 6 decks, dealer stands on soft 17, 10 chips a hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #simulation #probability #unclestory #mathtok",
+      "youtube_title": "Uncle Ray plays like the dealer. We simulated 100,000 of him.",
+      "youtube_text": "Uncle Ray plays like the dealer: hit to 17, never double, never split. Nina plays the chart. We ran 100,000 of each for 1,000 hands.\n\nRay wins 41% of hands, Nina 42%, yet the average Ray lost 561 chips and the average Nina 56. When you both bust, you lose (8% of hands), and Ray's best hands never pay double. Our own simulation: 6 decks, dealer stands on soft 17, 10 chips a hand. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #simulation #probability #unclestory #mathtok #shorts",
+      "series": "Simulation",
+      "tiktok_ai_label": true
     },
     {
       "id": "TS-05",
@@ -518,6 +520,16 @@
       "instagram_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
       "youtube_title": "The card counter who took a casino to court (True Stories of 21, Part 3)",
       "youtube_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law #shorts"
+    },
+    {
+      "id": "P1-34",
+      "date": "2026-12-31",
+      "dueAt": "2026-12-31T23:00:00+02:00",
+      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-34_count-with-me-4.mp4",
+      "tiktok_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2 (2-6 count +1, 7-9 count 0, 10-A count -1). Card math for fun.\n\n#mentalmath #brainteaser #challenge #cardgames #math",
+      "instagram_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser",
+      "youtube_title": "Count 24 cards, two at a time (Hi-Lo level 4)",
+      "youtube_text": "Level 4: two cards at a time. Comment your count before the reveal.\n\nAnswer: -2. Cards in pairs: 8 5 | 3 7 | 6 10 | 2 3 | 8 4 | J J | 10 6 | 7 A | 7 10 | K 8 | 9 Q | J 9. Running count after each card: 0, 1, 2, 2, 3, 2, 3, 4, 4, 5, 4, 3, 2, 3, 3, 2, 2, 1, 0, 0, 0, -1, -2, -2 (Hi-Lo: 2-6 +1, 7-9 0, 10-A -1). Counting is legal mental math; casinos can refuse to deal to counters; blackjack still has a house edge. Educational only, 18+.\n\n#cardcounting #mentalmath #challenge #blackjack #brainteaser #shorts"
     }
   ]
 }

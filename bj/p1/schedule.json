@@ -200,14 +200,16 @@
       "tiktok_ai_label": true
     },
     {
-      "id": "P1-20",
+      "id": "SIM-01",
       "date": "2026-12-16",
       "dueAt": "2026-12-16T02:00:00+02:00",
-      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-20_player-who-took-a-casino-to-court.mp4",
-      "tiktok_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, NJ Supreme Court, 1982. Scenes are illustrations, not photos. Card math for fun.\n\n#history #truestory #law #math #cardgames",
-      "instagram_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
-      "youtube_title": "The card counter who took a casino to court (True Stories of 21, Part 3)",
-      "youtube_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law #shorts"
+      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/sim/SIM-01_martingale-100k-players.mp4",
+      "tiktok_text": "We simulated 100,000 players using the \"can't lose\" doubling system. 88% ran out of chips. The math of streaks is brutal.\n\n#math #probability #statistics #simulation #cardgames #didyouknow",
+      "instagram_text": "\"You can't lose.\" We gave the Martingale to 100,000 blackjack players: 1,000 chips each, 1,000 hands. 88% went broke.\n\nDoubling after every loss never changes the odds of a hand (win 42%, push 8%, lose 49%). It just trades many tiny wins for one loss that takes everything. Our own simulation: 6 decks, dealer stands on soft 17, basic strategy. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #martingale #simulation #probability #statistics #mathtok",
+      "youtube_title": "We gave 100,000 players the \"unbeatable\" blackjack system",
+      "youtube_text": "\"You can't lose.\" We gave the Martingale to 100,000 blackjack players: 1,000 chips each, 1,000 hands. 88% went broke.\n\nDoubling after every loss never changes the odds of a hand (win 42%, push 8%, lose 49%). It just trades many tiny wins for one loss that takes everything. Our own simulation: 6 decks, dealer stands on soft 17, basic strategy. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #martingale #simulation #probability #statistics #mathtok #shorts",
+      "series": "Simulation",
+      "tiktok_ai_label": true
     },
     {
       "id": "P1-21",
@@ -506,6 +508,16 @@
       "instagram_text": "11 vs a dealer 10. Most people just hit. Would you double?\n\nAnswer: double. 6+5 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): double +17.9c, hit +11.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok",
       "youtube_title": "11 vs a dealer 10: hit or double?",
       "youtube_text": "11 vs a dealer 10. Most people just hit. Would you double?\n\nAnswer: double. 6+5 vs 10 (6 decks, dealer stands on soft 17, dealer checks for blackjack): double +17.9c, hit +11.9c per 1 bet. Educational only, 18+. Practice play, no real money. Blackjack has a house edge.\n\n#blackjack #blackjackstrategy #quiz #cardgames #mathtok #shorts"
+    },
+    {
+      "id": "P1-20",
+      "date": "2026-12-31",
+      "dueAt": "2026-12-31T02:00:00+02:00",
+      "url": "https://raw.githubusercontent.com/dylancalin/social-assets/main/bj/p1/P1-20_player-who-took-a-casino-to-court.mp4",
+      "tiktok_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, NJ Supreme Court, 1982. Scenes are illustrations, not photos. Card math for fun.\n\n#history #truestory #law #math #cardgames",
+      "instagram_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law",
+      "youtube_title": "The card counter who took a casino to court (True Stories of 21, Part 3)",
+      "youtube_text": "Counting cards in your head isn't cheating. One player proved it in court. True Stories of 21, Part 3.\n\nUston v. Resorts International, 89 N.J. 163, NJ Supreme Court, May 5, 1982. Rules differ by state: in New Jersey the court said a casino could not bar a player just for counting, but elsewhere casinos can still refuse to deal to counters. The scenes are code-drawn illustrations; no casino is named on screen. Counting is legal mental math; blackjack still has a house edge. Educational only, 18+.\n\n#blackjack #cardcounting #history #truestory #law #shorts"
     }
   ]
 }
